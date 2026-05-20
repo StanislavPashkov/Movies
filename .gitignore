@@ -1,0 +1,60 @@
+    # ─── Gradle ───────────────────────────────────────────────
+.gradle/
+build/
+**/build/
+
+# Gradle wrapper jar (генерируется локально)
+gradle/wrapper/gradle-wrapper.jar
+
+# ─── Android Studio / IntelliJ ────────────────────────────
+*.iml
+
+.idea
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/.name
+.idea/deploymentTargetDropDown.xml
+.idea/migrations.xml
+.idea/androidTestResultsUserPreferences.xml
+
+# ─── Локальные настройки (содержат API-ключи и пути машины) ─
+local.properties
+
+# ─── Скомпилированные и сгенерированные файлы ─────────────
+*.class
+*.jar
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# ─── ProGuard ─────────────────────────────────────────────
+proguard/
+
+# ─── Native build ─────────────────────────────────────────
+.externalNativeBuild/
+.cxx/
+
+# ─── Captures (Android Profiler) ──────────────────────────
+captures/
+
+# ─── Keystore (никогда не коммитить!) ─────────────────────
+*.jks
+*.keystore
+
+# ─── macOS ────────────────────────────────────────────────
+.DS_Store
+
+# ─── Windows ──────────────────────────────────────────────
+Thumbs.db
+Desktop.ini
+
+# ─── Claude Code (локальные настройки IDE) ────────────────
+.claude/
+
+# ─── Логи ─────────────────────────────────────────────────
+*.log
